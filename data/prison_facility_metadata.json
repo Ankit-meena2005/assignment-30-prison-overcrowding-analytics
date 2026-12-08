@@ -1,0 +1,20 @@
+[
+  {
+    "jail_type": "Central_Jail",
+    "utrc_active": true,
+    "dlsa_clinic": true,
+    "video_conferencing": true
+  },
+  {
+    "jail_type": "District_Jail",
+    "utrc_active": true,
+    "dlsa_clinic": true,
+    "video_conferencing": true
+  },
+  {
+    "jail_type": "Sub_Jail",
+    "utrc_active": false,
+    "dlsa_clinic": false,
+    "video_conferencing": false
+  }
+]
