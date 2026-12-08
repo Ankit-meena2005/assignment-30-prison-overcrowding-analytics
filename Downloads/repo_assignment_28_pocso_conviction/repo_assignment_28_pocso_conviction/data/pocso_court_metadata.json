@@ -1,0 +1,26 @@
+[
+  {
+    "region": "North",
+    "ftsc_operational": true,
+    "one_stop_centre": true,
+    "fsl_sla_days": 60
+  },
+  {
+    "region": "South",
+    "ftsc_operational": true,
+    "one_stop_centre": true,
+    "fsl_sla_days": 45
+  },
+  {
+    "region": "East",
+    "ftsc_operational": true,
+    "one_stop_centre": false,
+    "fsl_sla_days": 90
+  },
+  {
+    "region": "West",
+    "ftsc_operational": true,
+    "one_stop_centre": true,
+    "fsl_sla_days": 55
+  }
+]

@@ -1,0 +1,28 @@
+================================================================
+ASSIGNMENT 28: RAPE & POCSO CONVICTION RATE ANALYTICS
+================================================================
+Verified NCRB Benchmark Rows Loaded : 18
+2023 Overall IPC Conviction Rate    : 54.0% (Chargesheeting: 72.0%)
+2023 Rape Conviction Rate           : ~27-28% (-26.5 pp gap vs IPC)
+Exclusive POCSO Pendency Growth     : 122,617 (Mar 2022) -> 131,886 (Mar 2023) [+7.6%]
+
+--- PHASE 1 & 2: VERACITY AUDIT & TUKEY IQR ---
+Sentinel Values Converted (999 -> NaN) : 4
+Total Missing Cells Before Imputation  : 18
+FSL Delay Tukey IQR Outliers Flagged   : 4
+One-Way ANOVA (Trial Months vs Region) : F=0.573, p=0.6330
+
+--- PHASE 3 & 4: LEAKAGE-FREE PIPELINE & PCA ---
+Simulated Conviction Rate (N=400)      : 31.8%
+Test Accuracy : 70.00% | Precision : 70.59% | Recall : 32.43% | F1 : 44.44%
+PCA (PC1 + PC2) Cumulative Variance    : 55.77%
+
+--- OLAP ROLL-UP SUMMARY BY REGION ---
+        Cases  Conviction_Pct  Avg_FSL_Days
+Region                                     
+East       96            35.4         100.4
+North     138            30.4          94.3
+South      95            33.7          98.3
+West       71            26.8          92.6
+
+Charts saved successfully in outputs/.
