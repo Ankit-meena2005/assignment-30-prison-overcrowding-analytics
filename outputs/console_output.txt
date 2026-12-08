@@ -1,0 +1,26 @@
+================================================================
+ASSIGNMENT 30: UNDERTRIAL DETENTION & PRISON OVERCROWDING
+================================================================
+Verified NCRB PSI Years Loaded      : [2022, 2023, 2024]
+2022 Sanctioned Capacity vs Inmates : 436,266 vs 573,220 (Bed Deficit: 136,954 | 131.4%)
+Occupancy Trend (2022 -> 2024)      : 131.4% -> 120.8% -> 112.7%
+Undertrial Share (2022 -> 2024)     : 75.8% -> 76.2% -> 72.6% (93.9% released on bail in 2023)
+
+--- PHASE 1 & 2: VERACITY AUDIT & CHI-SQUARE TEST ---
+Sentinel Values Converted (-99 -> NaN) : 5
+Total Missing Cells Before Imputation  : 20
+Chi-Square (Surety vs Bail Granted)    : chi2=51.10, p=8.79e-13
+Section 479 BNSS Eligible Undertrials  : 199 / 450 (44.2%)
+
+--- PHASE 3 & 4: LEAKAGE-FREE PIPELINE & k-MEANS ---
+Test Accuracy : 73.45% | Precision : 73.58% | Recall : 70.91% | F1 : 72.22%
+k-Means (k=3) Cluster Centers (Months) : [[24.3, 30.3], [24.7, 120.0], [24.6, 67.5]]
+
+--- OLAP ROLL-UP SUMMARY BY JAIL TYPE ---
+               Inmates  Sec479_Eligible_Pct  Bail_Rate_Pct
+Jail_Type                                                 
+Central_Jail       183                 41.0           48.6
+District_Jail      189                 45.5           55.0
+Sub_Jail            78                 48.7           46.2
+
+Charts saved successfully in outputs/.

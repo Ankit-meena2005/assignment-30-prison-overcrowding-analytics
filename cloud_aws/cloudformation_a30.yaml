@@ -1,7 +1,7 @@
 AWSTemplateFormatVersion: '2010-09-09'
-Description: AWS S3 & CloudWatch Infrastructure for Assignment 28 (Rape & POCSO Conviction Analytics)
+Description: AWS S3 & CloudWatch Infrastructure for Assignment 30 (Undertrial Detention & Prison Overcrowding)
 Resources:
-  PocsoDataLakeBucket:
+  PrisonDataLakeBucket:
     Type: AWS::S3::Bucket
     Properties:
       VersioningConfiguration:
@@ -11,8 +11,8 @@ Resources:
         BlockPublicPolicy: true
         IgnorePublicAcls: true
         RestrictPublicBuckets: true
-  PocsoPipelineLogGroup:
+  PrisonPipelineLogGroup:
     Type: AWS::Logs::LogGroup
     Properties:
-      LogGroupName: /aws/assignment28-pocso-conviction/etl
+      LogGroupName: /aws/assignment30-prison-overcrowding/etl
       RetentionInDays: 30
